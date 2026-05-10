@@ -1,0 +1,17 @@
+# Executable files
+*.exe
+
+# Build folders
+build/
+bin/
+out/
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
+
+# Object files
+*.o
+*.obj
